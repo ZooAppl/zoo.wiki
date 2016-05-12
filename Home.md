@@ -7,3 +7,4 @@
 * Michal Ringer - *backend,*
 * Erik Macej - *celkový vzhľad (design),*
 * Matúš Sedlák - *wiki web, dokumentácia*
+
