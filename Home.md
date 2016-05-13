@@ -3,8 +3,9 @@
 
 
 **Vývoj:**
-* Marek Zgabaj -  *načítanie QR-kódov, notifikácie*
+* Marek Zgabaj -  *design, kostra aplikácie, notifikácie*
 * Michal Ringer - *backend,*
 * Erik Macej - *celkový vzhľad (design),*
-* Matúš Sedlák - *wiki web, dokumentácia*
+* Matúš Sedlák - *načítanie QR, dokumentácia*
 
+##  O aplikácii
