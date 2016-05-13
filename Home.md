@@ -17,4 +17,6 @@ Každé zvierat ma pri svojej klietke unikátny QR-kód, ktorý si použivateľ 
 
 Náučné texty sa daju prehliadať aj offline priamo v aplikácii. 
 
-Aplikácia vyhadzuje taktiež systémové notifikácie o momentálnych udalostiach v ZOO (kŕmenie zvierat, prevádzka lanovky...)
+Aplikácia vyhadzuje taktiež systémové notifikácie o momentálnych udalostiach v ZOO (kŕmenie zvierat, prevádzka lanovky...). Tieto upozornenia sa dajú vypnúť v nastaveniach.
+
+Ďalej obsahuje - cenníky reštaurácii, extérne odkazy, čísla núdzovych liniek.
