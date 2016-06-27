@@ -20,5 +20,5 @@ Náučné texty sa daju prehliadať aj offline priamo v aplikácii.
 
 Ďalej obsahuje - extérne odkazy, čísla núdzovych liniek.
 
----
+-
 Použili sme Ionic a Cordova framework.
