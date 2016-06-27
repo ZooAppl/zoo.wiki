@@ -18,7 +18,6 @@ Každé zviera ma pri svojej klietke unikátny QR-kód, ktorý si použivateľ o
 
 Náučné texty sa daju prehliadať aj offline priamo v aplikácii. 
 
-Ďalej obsahuje - extérne odkazy.
 
 -
 Použili sme Ionic a Cordova framework.
