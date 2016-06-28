@@ -5,7 +5,6 @@
 **Vývoj:**
 * Marek Zgabaj -  *GUI* *splash* *layout*
 * Michal Ringer - *backend(javascript)*
-* Erik Macej - *GUI*
 * Matúš Sedlák - *wiki* *QR plugin* *icon*
 + dokumentácia
 
