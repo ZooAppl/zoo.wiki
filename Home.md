@@ -3,10 +3,10 @@
 
 
 **Vývoj:**
-* Marek Zgabaj -  *design*
-* Michal Ringer - *backend*
-* Erik Macej - *celkový vzhľad*
-* Matúš Sedlák - *načítanie QR*
+* Marek Zgabaj -  *GUI* *splash* *layout*
+* Michal Ringer - *backend(javascript)*
+* Erik Macej - *GUI*
+* Matúš Sedlák - *wiki* *QR plugin* *icon*
 + dokumentácia
 
 ##  O aplikácii
@@ -20,4 +20,7 @@ Náučné texty sa daju prehliadať aj offline priamo v aplikácii.
 
 
 -
-Použili sme Ionic a Cordova framework.
+
+## Finálna verzia aplikácie :
+
+* Na vývoj aplikácie sme použili Ionic framework. Aplikácia poskytuje jednoduché a intuitívne používateľské rozhranie, pomocou ktorého sa môže užívateľ dozvedieť zaujímavosti o jednotlivých zvieratách v zoo. Po zapnutí aplikácie a následnej  úvodnej obrazovke je používateľ presmerovaný na tab z ilustračnou mapou zoo. V další tab obsahuje texty o zvieratách, ktoré sú dostupne v dvoch verziách – pre deti a dospelých. Obsah sa da prepínať v tabe pre nastavenia, spolu z možnosťou vypnutia/zapnutia notifikácií. Okrem toho je k dispozícií skenovanie QR kódov, umiestnených pri klietkach, ktoré umožňuje pohodlné vyhľadávanie v dostupných zdrojoch.
