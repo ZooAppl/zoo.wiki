@@ -10,6 +10,8 @@
 + dokumentácia
 
 ##  O aplikácii
+Zadanie: Vašou úlohou bude implementovať mobilnú aplikáciu, ktorá umožní návštevníkom získať dodatočné informácie pre miesta záujmu (dodatočný text, obrázky, odkazy, ...). Vzhľadom na takmer nemožnú automatickú lokalizáciu využite QR-kódy, alebo podobnú technológiu.
+
 Aplikácia je určená pre Zoologickú záhradu na získavanie dotatočných informácii o zvieratách. Je určená na to, aby  sa návštevník zoo, ktorý si stiahne túto aplikáciu, dozvedel o zvieratách , čo najviac informácii.
 
 Aplikácia ma 2 režimy - for kids a for adults. Režimy sa líšia v náucných textoch a trošku v dizajne (farby). 
